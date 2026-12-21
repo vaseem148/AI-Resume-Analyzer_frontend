@@ -178,6 +178,10 @@
     "yes": "Yes, delete",
     "deleted": "The CV was deleted."
   },
+  "sample": {
+    "site-engineer": "Senior Civil Engineer",
+    "hr": "Human Resources Specialist"
+  },
   "trait": {
     "columns": "Two columns that a simple reader mixes up",
     "header": "Tables, and the phone number in the page header",

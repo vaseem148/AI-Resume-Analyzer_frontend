@@ -25,7 +25,7 @@ const { open, opening } = useSample();
           :class="{ 'animate-pulse': opening === sample.id }"
         />
         <span class="mt-3 leading-snug font-semibold group-hover:text-pen"
-          ><bdi>{{ sample.headline }}</bdi></span
+          ><bdi>{{ sample.arabic ? $t(`sample.${sample.id}`) : sample.headline }}</bdi></span
         >
         <span class="mt-0.5 text-[0.925rem] leading-snug text-ink-soft">{{
           $t(`trait.${sample.trait}`)
