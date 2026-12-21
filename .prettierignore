@@ -1,0 +1,6 @@
+.nuxt
+.output
+app/api/schema.d.ts
+openapi.json
+pnpm-lock.yaml
+docs

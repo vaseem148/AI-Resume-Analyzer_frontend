@@ -1,0 +1,35 @@
+import type { components } from "./schema";
+
+type S = components["schemas"];
+
+export type AdView = S["AdView"];
+export type BillLine = S["BillLine"];
+export type Box = S["Box"];
+export type CheckedWording = S["CheckedWording"];
+export type Cv = S["Cv"];
+export type CvDetail = S["CvDetail"];
+export type CvListItem = S["CvListItem"];
+export type CvSummary = S["CvSummary"];
+export type EditRequest = S["EditRequest"];
+export type EditView = S["EditView"];
+export type Evidence = S["Evidence"];
+export type FairnessRow = S["FairnessRow"];
+export type Finding = S["Finding"];
+export type FixView = S["FixView"];
+export type HiringSummary = S["HiringSummary"];
+export type HiringView = S["HiringView"];
+export type Line = S["Line"];
+export type Mark = S["Mark"];
+export type MatchView = S["MatchView"];
+export type NewFact = S["NewFact"];
+export type Person = S["Person"];
+export type Ranking = S["Ranking"];
+export type RankingRow = S["RankingRow"];
+export type ReadDocument = S["ReadDocument"];
+export type Requirement = S["Requirement"];
+export type SampleView = S["SampleView"];
+export type ScoreLine = S["ScoreLine"];
+export type SignedIn = S["SignedIn"];
+export type SkillName = S["SkillName"];
+export type Strength = S["Strength"];
+export type Suggestions = S["Suggestions"];

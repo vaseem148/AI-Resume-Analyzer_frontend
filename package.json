@@ -1,0 +1,57 @@
+{
+  "name": "sira-web",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "license": "MIT",
+  "packageManager": "pnpm@11.3.0",
+  "engines": {
+    "node": ">=22.12"
+  },
+  "scripts": {
+    "postinstall": "nuxt prepare",
+    "dev": "nuxt dev --port 3014",
+    "build": "nuxt build",
+    "start": "node --env-file-if-exists=.env scripts/start.mjs",
+    "types": "openapi-typescript openapi.json -o app/api/schema.d.ts",
+    "format": "prettier --write .",
+    "format:check": "prettier --check .",
+    "lint": "eslint . --max-warnings 0",
+    "typecheck": "nuxt typecheck",
+    "test": "vitest run",
+    "drive": "node scripts/drive.mjs",
+    "screenshots": "node scripts/screenshots.mjs"
+  },
+  "dependencies": {
+    "@fontsource-variable/alexandria": "^5.3.1",
+    "@fontsource-variable/bricolage-grotesque": "5.3.2",
+    "@fontsource/ibm-plex-sans": "^5.3.1",
+    "@fontsource/ibm-plex-sans-arabic": "^5.3.1",
+    "@nuxtjs/i18n": "10.8.0",
+    "@pinia/nuxt": "1.0.4",
+    "@tailwindcss/vite": "4.3.5",
+    "nuxt": "4.7.1",
+    "openapi-fetch": "0.17.0",
+    "pdfjs-dist": "6.5.438",
+    "pinia": "4.1.1",
+    "tailwindcss": "4.3.5",
+    "vue": "3.5.48",
+    "vue-router": "^5.7.6"
+  },
+  "devDependencies": {
+    "@nuxt/eslint": "1.17.0",
+    "@types/node": "^26.6.12",
+    "@vitejs/plugin-vue": "^6.1.2",
+    "@vue/test-utils": "2.6.0",
+    "eslint": "10.17.0",
+    "happy-dom": "21.0.4",
+    "openapi-typescript": "7.13.0",
+    "prettier": "3.10.3",
+    "puppeteer-core": "26.3.0",
+    "sharp": "0.35.6",
+    "typescript": "~5.9.3",
+    "vitest": "5.1.2",
+    "vue-i18n": "11.5.2",
+    "vue-tsc": "^3.4.4"
+  }
+}

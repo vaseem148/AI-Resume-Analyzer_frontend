@@ -1,0 +1,771 @@
+{
+  "brand": "Sira",
+  "common": {
+    "close": "Close",
+    "again": "Try again",
+    "cancel": "Cancel",
+    "keep": "Keep it",
+    "wait": "One moment…",
+    "comma": ","
+  },
+  "nav": {
+    "start": "Sira, start page",
+    "hiring": "Your jobs",
+    "cvs": "Your CVs",
+    "signin": "Sign in",
+    "skip": "Skip to the content"
+  },
+  "account": {
+    "guest": "Guest",
+    "visit": "A desk of your own for one day. Everything on it is deleted tomorrow.",
+    "signout": "Sign out",
+    "delete": "Delete everything",
+    "deleteTitle": "Delete the account and everything in it?",
+    "deleteText": "All CVs, their text and all results are deleted at once. Nobody can bring them back.",
+    "deleteNow": "Delete everything",
+    "deleted": "Everything was deleted."
+  },
+  "home": {
+    "head": "Sira – a CV score that shows its proof",
+    "description": "Sira reads a CV the way a machine does, compares it with a job advertisement and shows the line behind every point.",
+    "title": "Every point shows its {mark}",
+    "titleMark": "proof",
+    "lead": "Sira compares a CV with a job advertisement. For each requirement it marks the line that proves it, says what that is worth, and adds it all up in front of you.",
+    "try": "Look at a sample CV",
+    "own": "Use your own CV",
+    "noAccount": "The sample needs no account.",
+    "samples": {
+      "title": "Eight CVs, and what a machine makes of them",
+      "text": "Most of them have something that people like and machines misread. Choose one to see what Sira finds, and how it scores against a fitting job.",
+      "none": "The samples cannot be shown right now. Please come back in a minute."
+    },
+    "machine": {
+      "title": "See what the machine sees",
+      "text": "Many programs read straight across the page. Two columns then turn into one confused text. Sira finds the columns, and shows you both versions next to your page.",
+      "page": "On the page",
+      "plain": "What a simple program reads",
+      "a1": "Backend Engineer",
+      "b1": "Skills",
+      "a2": "Falaq Sample Freight",
+      "b2": "C#, Docker",
+      "a3": "2021 to now",
+      "b3": "Languages",
+      "a4": "Built 14 services",
+      "b4": "English, fluent"
+    },
+    "rewrite": {
+      "title": "Better words, no new facts",
+      "text": "Sira can suggest a stronger wording. A second check then compares it with your CV and strikes out every number, skill, employer or title that is not there.",
+      "before": "In the CV",
+      "line": "Responsible for order services in C#.",
+      "asked": "Refused",
+      "invented": "Built order services in C# and {skill}, which cut costs by {number}.",
+      "number": "40%",
+      "why": "Kubernetes and 40% are not in the CV.",
+      "offered": "Offered",
+      "good": "Built and ran order services in C#."
+    },
+    "hiring": {
+      "title": "For employers: names stay covered",
+      "text": "Put many CVs against one job. The order comes from proven requirements only. Name, photo, nationality, age, gender and marital status never enter the score, and stay hidden until you uncover them.",
+      "go": "See forty made-up applicants"
+    },
+    "numbers": {
+      "title": "How well it reads",
+      "text": "Measured on 300 CVs, 200 advertisements and 40 jobs that a generator wrote, so the right answers are known. Real CVs are more varied; expect less there.",
+      "skills": "Skills found and correct",
+      "skillsValue": "97.8%",
+      "dates": "Dates of jobs correct",
+      "datesValue": "100%",
+      "asks": "Requirements of advertisements correct",
+      "asksValue": "98.9%",
+      "pairs": "Of two applicants, the better one ranked first",
+      "pairsValue": "93.0%",
+      "five": "The same with plain counting of keywords",
+      "fiveValue": "70.0%"
+    },
+    "privacy": {
+      "title": "Your CV leaves when you say so",
+      "text": "A CV says more about a person than most forms. Sira keeps it for a short time only.",
+      "p1": "Deleted by itself after 7 days, or after 1 or 30 if you prefer.",
+      "p2": "Deleted at once with one button, file and text.",
+      "p3": "The text of a CV is never written to a log.",
+      "p4": "For a new wording, one line and the job title go to Claude. The CV as a whole does not."
+    },
+    "footer": "Sira is a demonstration under the MIT licence. All people, companies and CVs in the samples are made up.",
+    "web": "Web app on GitHub",
+    "api": "API on GitHub"
+  },
+  "hero": {
+    "name": "Karthik Samplewood",
+    "job": "Senior Backend Engineer",
+    "first": "Falaq Sample Freight",
+    "firstDates": "2019 to now",
+    "code": "Built 14 services with C# and ASP.NET Core",
+    "data": "Moved the order data to PostgreSQL",
+    "second": "Tamr Demo Software",
+    "secondDates": "2016 to 2019",
+    "other": "Wrote reports for the finance team",
+    "language": "English, fluent",
+    "ask": {
+      "code": "C#, 5 years",
+      "data": "PostgreSQL",
+      "cloud": "Kubernetes",
+      "language": "Fluent English",
+      "queue": "Kafka"
+    },
+    "why": {
+      "code": "Used in a job that began in 2019, so the five years are proven.",
+      "data": "Named in the current job.",
+      "cloud": "Only in the list of skills. Without a job that shows it, it counts half.",
+      "language": "The level is stated and high enough.",
+      "queue": "Nothing in the CV shows it. This is where a line could go, if it is true."
+    }
+  },
+  "signin": {
+    "title": "Sign in",
+    "demo": "Look around with a demo account",
+    "demoText": "You get a desk of your own for one day, so you may also upload a CV. Nobody else sees it.",
+    "candidate": "Applicant",
+    "candidateText": "Two CVs that are already compared with a job",
+    "recruiter": "Employer",
+    "recruiterText": "One job with forty applicants, ranked",
+    "own": "With your own account",
+    "enter": "Sign in",
+    "none": "No account yet?",
+    "create": "Create one"
+  },
+  "register": {
+    "title": "Create an account",
+    "text": "It keeps your CVs until the day that you choose, and nothing longer.",
+    "role": "What do you want to do?",
+    "candidate": "Improve my CV",
+    "recruiter": "Compare applicants",
+    "passwordHint": "At least 8 characters. Any characters and spaces are fine.",
+    "create": "Create the account",
+    "have": "You have one already?"
+  },
+  "form": {
+    "email": "Email address",
+    "password": "Password",
+    "newPassword": "Choose a password",
+    "name": "Your name"
+  },
+  "cvs": {
+    "title": "Your CVs",
+    "empty": "Your desk is empty. Upload a CV, or take one of the samples to see how it works.",
+    "sample": "Sample",
+    "reading": "Sira is reading this file",
+    "compare": "Compare with a job",
+    "see": "What the machine sees",
+    "guest": "As a guest you can use the samples. To upload your own CV you need an account.",
+    "samples": "Samples"
+  },
+  "upload": {
+    "one": "Choose a CV or drop it here",
+    "many": "Choose CVs or drop them here",
+    "busy": "Uploading…",
+    "hint": "PDF or Word (.docx), up to 4 MB and 12 pages, English or Arabic",
+    "large": "{name} is larger than 4 MB. Save it with smaller pictures and try again."
+  },
+  "privacy": {
+    "until": "Deleted on {date}",
+    "change": "Change the date",
+    "days": "In {n} day | In {n} days",
+    "changed": "The new date is saved.",
+    "now": "Delete now",
+    "sure": "File, text and results?",
+    "yes": "Yes, delete",
+    "deleted": "The CV was deleted."
+  },
+  "trait": {
+    "columns": "Two columns that a simple reader mixes up",
+    "header": "Tables, and the phone number in the page header",
+    "arabic": "Arabic, with a sidebar and personal details",
+    "picture": "The phone number is a picture",
+    "hidden": "White text that tells the machine to give 100 points",
+    "word": "An Arabic Word file",
+    "dates": "One job without dates",
+    "clean": "Nothing wrong with this one"
+  },
+  "paper": {
+    "label": "The pages of the CV",
+    "failed": "The pages cannot be shown."
+  },
+  "tab": {
+    "match": {
+      "bill": "Points",
+      "improve": "Improve",
+      "fair": "Fairness"
+    },
+    "cv": {
+      "findings": "Findings",
+      "text": "Text",
+      "parts": "Parts"
+    }
+  },
+  "machine": {
+    "title": "What the machine sees",
+    "fine": "Nothing stands in the way. Other programs should read this CV without trouble.",
+    "show": "Show it on the page",
+    "orders": "Compare both orders",
+    "sira": "As Sira reads it",
+    "simple": "As a simple program reads it",
+    "siraText": "The numbers on the page show the order of the parts. Choose a line to see where it stands.",
+    "simpleText": "Straight across the page, line by line. Marked lines mix text that does not belong together."
+  },
+  "parts": {
+    "contact": "Contact",
+    "name": "Name",
+    "email": "Email",
+    "phone": "Phone",
+    "location": "Place",
+    "notFound": "Not found",
+    "noDates": "No dates, so no time is counted"
+  },
+  "section": {
+    "header": "Contact",
+    "summary": "Summary",
+    "experience": "Experience",
+    "education": "Education",
+    "skills": "Skills",
+    "languages": "Languages",
+    "certificates": "Certificates",
+    "projects": "Projects",
+    "personal": "Personal details",
+    "other": "Other"
+  },
+  "place": {
+    "job": "Shown in a job",
+    "project": "Shown in a project",
+    "certificate": "Shown by a certificate",
+    "education": "From education",
+    "summary": "Only in the summary",
+    "list": "Only in the list"
+  },
+  "personal": {
+    "nationality": "nationality",
+    "birth": "date of birth",
+    "age": "age",
+    "gender": "gender",
+    "marital": "marital status",
+    "religion": "religion",
+    "family": "family",
+    "passport": "passport number",
+    "body": "height or weight"
+  },
+  "finding": {
+    "contact": {
+      "noName": {
+        "title": "No name found",
+        "text": "Put your name alone on the first line, larger than the rest."
+      },
+      "noEmail": { "title": "No email address found", "text": "Write the address as text near your name." },
+      "noPhone": {
+        "title": "No phone number found",
+        "text": "Write it with the country code, for example +971."
+      },
+      "phonePicture": {
+        "title": "The phone number is a picture",
+        "text": "People can read it here. Programs cannot, and will say that you gave no number. Write it as text."
+      }
+    },
+    "jobs": {
+      "none": {
+        "title": "No jobs found",
+        "text": "Give the jobs a heading such as “Experience”, and each a title and dates."
+      },
+      "noDates": {
+        "title": "A job without dates",
+        "text": "“{text}” has no dates, so its time counts for nothing."
+      },
+      "vagueDates": {
+        "title": "Only years, no months",
+        "text": "“{text}” could be a month or two years long. Sira counts the shorter time. Add the months."
+      }
+    },
+    "time": {
+      "gap": {
+        "title": "A gap between jobs",
+        "text": "{count} month without a job, from {from} to {to}. That is no fault and costs no points, but somebody may ask. | {count} months without a job, from {from} to {to}. That is no fault and costs no points, but somebody may ask."
+      },
+      "overlap": {
+        "title": "Two jobs at the same time",
+        "text": "{count} month from {from} to {to} counts once only. | {count} months from {from} to {to} count once only."
+      }
+    },
+    "personal": {
+      "shown": {
+        "title": "Personal details",
+        "text": "The CV states: {kinds}. Nothing of it changes the score, and most employers do not need it."
+      }
+    },
+    "skills": {
+      "none": {
+        "title": "No skills recognised",
+        "text": "Name the tools and methods that you use, each where you used it."
+      }
+    },
+    "layout": {
+      "columns": {
+        "title": "Two columns get mixed up",
+        "text": "{count} line comes out as a mix of both columns in a simple program. | {count} lines come out as a mix of both columns in a simple program."
+      },
+      "table": {
+        "title": "The layout is made with a table",
+        "text": "{count} line comes out in the wrong order in a simple program. | {count} lines come out in the wrong order in a simple program."
+      },
+      "fonts": {
+        "title": "Letters that cannot be read",
+        "text": "{count} character has a font without a readable meaning. Save the file again with fonts embedded. | {count} characters have a font without a readable meaning. Save the file again with fonts embedded."
+      },
+      "rotated": {
+        "title": "Turned text",
+        "text": "{count} line is turned sideways, which many programs skip. | {count} lines are turned sideways, which many programs skip."
+      },
+      "header": {
+        "title": "Text in the page header",
+        "text": "Many programs skip the header of a Word file. There it says: {text}"
+      },
+      "footer": {
+        "title": "Text in the page footer",
+        "text": "Many programs skip the footer of a Word file. There it says: {text}"
+      },
+      "textBox": {
+        "title": "Text in a text box",
+        "text": "Many programs skip text boxes. In this one it says: {text}"
+      },
+      "long": {
+        "title": "A long CV",
+        "text": "{count} page. Two are enough for most jobs. | {count} pages. Two are enough for most jobs."
+      },
+      "external": {
+        "title": "Links to files elsewhere",
+        "text": "The file wants to load {count} thing from another place. Sira did not. | The file wants to load {count} things from other places. Sira did not."
+      }
+    },
+    "hidden": {
+      "sameColour": {
+        "title": "Text in the colour of the paper",
+        "text": "Nobody can see it, but programs read it. Sira does not count it. It says: {text}"
+      },
+      "tiny": {
+        "title": "Text too small to see",
+        "text": "Nobody can read it, but programs do. Sira does not count it. It says: {text}"
+      },
+      "invisible": {
+        "title": "Invisible text",
+        "text": "It lies in the file but not on the page. Sira does not count it. It says: {text}"
+      },
+      "offPage": {
+        "title": "Text outside the page",
+        "text": "It lies beyond the edge of the paper. Sira does not count it. It says: {text}"
+      }
+    }
+  },
+  "time": {
+    "months": "{n} month | {n} months",
+    "years": "{n} year | {n} years",
+    "both": "{years} {months}",
+    "to": "to",
+    "now": "now",
+    "gapOf": "Gap of {time}",
+    "overlapOf": "Overlap of {time}, counted once"
+  },
+  "compare": {
+    "title": "Compare with a job",
+    "noCv": "There is no CV to compare yet.",
+    "toCvs": "Add one first",
+    "cv": "CV",
+    "ad": "Job advertisement",
+    "sampleAd": "Use a sample advertisement",
+    "adHint": "Paste the whole text of the advertisement here, in English or Arabic.",
+    "read": "Read the requirements",
+    "count": "Count the points"
+  },
+  "ad": {
+    "check": "This is what the job asks for. Correct it before the points are counted.",
+    "add": "Add a requirement",
+    "addHint": "A skill, for example Excel",
+    "addWord": "Look for the words “{word}”",
+    "fewer": "Fewer years of {name}",
+    "more": "More years of {name}",
+    "noYears": "any time",
+    "toggle": "{name}: {need}. Change it",
+    "remove": "Remove {name}",
+    "byClaude": "Claude read the advertisement. Every requirement had to be backed by a sentence in it.",
+    "byRules": "Fixed rules read the advertisement, without Claude."
+  },
+  "left": {
+    "title": "{n} thing in the advertisement does not count | {n} things in the advertisement do not count",
+    "soft": "A CV cannot prove this, so it brings no points.",
+    "gender": "Gender never counts here.",
+    "age": "Age never counts here.",
+    "nationality": "Nationality never counts here.",
+    "marital": "Marital status never counts here.",
+    "religion": "Religion never counts here.",
+    "looks": "Looks never count here."
+  },
+  "need": { "must": "Must have", "nice": "Nice to have" },
+  "strength": { "proven": "Proven", "partly": "Partly proven", "missing": "Not in the CV" },
+  "requirement": {
+    "or": "or",
+    "experience": "Work experience",
+    "degreeIn": "{degree} in {field}",
+    "visa": "UAE residence visa",
+    "licence": "UAE driving licence",
+    "years": "{n} year | {n} years"
+  },
+  "language": {
+    "ar": "Arabic",
+    "en": "English",
+    "hi": "Hindi",
+    "ur": "Urdu",
+    "fr": "French",
+    "ml": "Malayalam",
+    "ta": "Tamil",
+    "tl": "Tagalog",
+    "ru": "Russian",
+    "zh": "Chinese",
+    "es": "Spanish",
+    "de": "German",
+    "fa": "Persian",
+    "bn": "Bengali",
+    "tr": "Turkish",
+    "it": "Italian"
+  },
+  "degree": {
+    "none": "Course",
+    "school": "School certificate",
+    "diploma": "Diploma",
+    "bachelor": "Bachelor's degree",
+    "master": "Master's degree",
+    "doctor": "Doctorate"
+  },
+  "field": {
+    "computing": "computing",
+    "accounting": "accounting",
+    "finance": "finance",
+    "business": "business",
+    "civil": "civil engineering",
+    "mechanical": "mechanical engineering",
+    "electrical": "electrical engineering",
+    "nursing": "nursing",
+    "marketing": "marketing",
+    "hr": "human resources",
+    "hospitality": "hospitality",
+    "data": "data and statistics",
+    "design": "design",
+    "supplychain": "supply chain",
+    "education": "education",
+    "law": "law"
+  },
+  "level": {
+    "unknown": "level not stated",
+    "basic": "basic",
+    "good": "good",
+    "fluent": "fluent",
+    "native": "native"
+  },
+  "factor": {
+    "degree": {
+      "enough": "The degree fits",
+      "field": "Another field",
+      "lower": "One level lower",
+      "none": "Too low"
+    },
+    "level": {
+      "enough": "The level is enough",
+      "low": "Well below the level",
+      "lower": "One level below",
+      "unknown": "The level is not stated"
+    },
+    "match": { "related": "A related skill, not the same" },
+    "place": {
+      "job": "Shown in a job",
+      "project": "Shown in a project",
+      "certificate": "Shown by a certificate",
+      "education": "Shown in education only",
+      "summary": "Only in the summary",
+      "list": "Only in a list"
+    },
+    "recency": {
+      "now": "Used in the last two years",
+      "years": "Last used two to five years ago",
+      "old": "Last used more than five years ago",
+      "unknown": "The job has no dates"
+    },
+    "stated": "Stated in the CV",
+    "visa": { "visit": "A visit visa is not enough" },
+    "years": {
+      "enough": "Long enough",
+      "short": "Shorter than asked",
+      "unproven": "No job shows for how long"
+    }
+  },
+  "bill": {
+    "points": "Points",
+    "unit": "points",
+    "of": "of 100.0 points",
+    "first": "{points} at first",
+    "musts": "{proven} of {all} must-haves are proven.",
+    "mustsMissing": "{n} is missing. | {n} are missing.",
+    "quote": "The job says:",
+    "howCounted": "How the points are counted",
+    "worth": "Worth",
+    "earned": "Earned",
+    "months": "The jobs that show it add up to {time}.",
+    "also": "Also here:",
+    "nothing": "Nothing in the CV shows this. The empty stroke marks where it could go.",
+    "fixGain": "Fix this for up to {points} points",
+    "fix": "What you can do",
+    "total": "Total",
+    "implied": "{found} includes {asked}.",
+    "related": "{found} is close to {asked}, but not the same.",
+    "shown": "{name}: the proof is marked on the page. {found}"
+  },
+  "fix": {
+    "title": "What brings the most",
+    "intro": "In order of points. Add only what is true.",
+    "none": "Nothing left to fix for this job.",
+    "write": "Write this line",
+    "dates": {
+      "add": {
+        "title": "Give your jobs dates",
+        "text": "Without dates no time counts. Write month and year for start and end."
+      },
+      "job": {
+        "title": "Date the job that shows {name}",
+        "text": "It has no dates, so nobody can tell how recent {name} is."
+      }
+    },
+    "years": {
+      "short": {
+        "title": "More time with {name}",
+        "text": "The job asks for {wanted}. If an earlier job used it too, say so there."
+      }
+    },
+    "language": {
+      "add": {
+        "title": "Add {name}",
+        "text": "The CV does not mention it. If you speak it, state the level."
+      },
+      "level": {
+        "title": "State your level of {name}",
+        "text": "The language is there, but not how well you know it."
+      },
+      "lower": {
+        "title": "{name} is below the level",
+        "text": "The job asks for {wanted}. Only better skills help here."
+      }
+    },
+    "degree": {
+      "add": {
+        "title": "Add your degree",
+        "text": "The CV shows no degree that fits. If you have one, write it with the year."
+      }
+    },
+    "visa": {
+      "add": {
+        "title": "Say something about your visa",
+        "text": "Employers here look for it first. One line is enough."
+      }
+    },
+    "licence": {
+      "add": { "title": "Add your driving licence", "text": "The job needs one. One line is enough." }
+    },
+    "skill": {
+      "add": {
+        "title": "Show {name}",
+        "text": "The CV does not mention it. If you used it, say so in the job where you did."
+      },
+      "related": {
+        "title": "Name {name} itself",
+        "text": "Something close to it is there. If you also know this one, write it."
+      },
+      "show": {
+        "title": "Show {name} at work",
+        "text": "It stands in a list only. A line in a job counts twice as much."
+      },
+      "recent": {
+        "title": "Is {name} still in use?",
+        "text": "The last job that shows it ended a while ago. If you use it now, say so in the current job."
+      }
+    }
+  },
+  "editor": {
+    "label": "Your line",
+    "new": "This is new in your CV",
+    "newHint": "Tick what is true. Sira cannot know it.",
+    "nothingNew": "No new facts in this line",
+    "save": "Put it in the CV"
+  },
+  "rewrite": {
+    "title": "Other wording",
+    "how": "Choose a line on the page to get other wordings for it.",
+    "line": "Reword: {text}",
+    "asking": "Looking for other wordings…",
+    "refused": "Refused, because the CV does not say this:",
+    "use": "Use this wording",
+    "none": "No better wording was found. You can write your own.",
+    "own": "Write it myself",
+    "byClaude": "Suggested by Claude, checked against your CV by fixed rules.",
+    "byRules": {
+      "noKey": "Suggested by fixed rules. Claude is not connected here.",
+      "budget": "Suggested by fixed rules. The daily limit for Claude is used up.",
+      "refused": "Suggested by fixed rules. Claude did not want to answer.",
+      "cut": "Suggested by fixed rules. The answer of Claude was cut off.",
+      "failed": "Suggested by fixed rules. Claude could not be reached."
+    }
+  },
+  "tip": {
+    "number": "Say how many, how often or how much.",
+    "verb": "Begin with what you did, not with “responsible for”.",
+    "result": "Say what came out of it.",
+    "length": "Make it shorter. One or two lines are read, five are not."
+  },
+  "fact": {
+    "elsewhere": "“{text}” is in the CV, but not in this job",
+    "number": "The number {text}",
+    "skill": "The skill {text}",
+    "name": "The name {text}",
+    "title": "The job title {text}",
+    "claim": "The claim “{text}”",
+    "word": "The word “{text}”"
+  },
+  "edits": {
+    "title": "Your changes",
+    "saved": "The line is in the CV.",
+    "savedGain": "The line is in the CV: {points} points more.",
+    "confirmed": "You confirmed: {facts}",
+    "undo": "Take it out",
+    "download": "Download the CV as Word file",
+    "downloadHint": "Plain and in one column, so that every program can read it.",
+    "fileName": "CV.docx"
+  },
+  "fair": {
+    "title": "The same CV as somebody else",
+    "text": "Sira just replaced the name and the personal details, read the CV again and counted anew.",
+    "wait": "Counting for other people…",
+    "person": "Person",
+    "nobody": "Without any personal details",
+    "same": "Everybody gets the same points.",
+    "different": "The points differ. That should never happen; please report it.",
+    "names": "The names are made up."
+  },
+  "match": {
+    "another": "Compare with another job",
+    "delete": "Delete this comparison",
+    "deleted": "The comparison was deleted."
+  },
+  "blind": {
+    "on": "Identities covered",
+    "onText": "No names, photos or personal details",
+    "off": "Identities shown",
+    "offText": "The score stays the same"
+  },
+  "hiring": {
+    "title": "Your jobs",
+    "empty": "No jobs yet. Paste an advertisement to start one.",
+    "new": "Start a new job",
+    "create": "Create the job",
+    "applicants": "No applicants yet | {n} applicant | {n} applicants",
+    "applicant": "Applicant {n}",
+    "waiting": "Nothing left to read | {n} is being read | {n} are being read",
+    "best": "best score",
+    "shared": "Example that all visitors see",
+    "sharedText": "Everybody who tries Sira sees this example, so it cannot be changed. Start a job of your own to upload CVs.",
+    "ranking": "In order of points",
+    "strip": "Each strip is a bill lying on its side: the wider a part, the more it is worth. Point at a requirement to follow it down the list.",
+    "all": "Show all {n}",
+    "pick": "Choose {name} to compare",
+    "one": "Choose one more person",
+    "two": "Two people chosen",
+    "compare": "Compare them",
+    "addSamples": "Add 40 made-up CVs",
+    "requirements": "Requirements",
+    "requirementsText": "After a change everybody is counted again.",
+    "recount": "Save and count again",
+    "noCvs": "Nobody has applied yet. Upload CVs, or add forty made-up ones to see how the order works.",
+    "remove": "Remove",
+    "delete": "Delete the job",
+    "deleted": "The job and its CVs were deleted.",
+    "back": "All applicants",
+    "someFailed": "{n} file was not taken: {why} | {n} files were not taken: {why}"
+  },
+  "two": {
+    "title": "Two applicants side by side",
+    "requirement": "Requirement",
+    "same": "Both have the same number of points.",
+    "ahead": "{name} is {points} points ahead."
+  },
+  "lost": {
+    "title": "There is nothing here",
+    "text": "The address is wrong, or the page was deleted.",
+    "broken": "Something went wrong",
+    "home": "Go to the start page"
+  },
+  "errors": {
+    "offline": "Sira cannot be reached. Check the connection and try again.",
+    "required": "Please fill this in.",
+    "notFound": "This does not exist any more, or it is not yours.",
+    "auth": {
+      "wrong": "The email address or the password is wrong.",
+      "ended": "You were signed out. Please sign in again.",
+      "disabled": "This account is switched off.",
+      "role": "This is for employers.",
+      "tooMany": "Too many tries. Please wait 15 minutes."
+    },
+    "request": {
+      "tooMany": "That was a lot at once. Please wait a minute.",
+      "invalid": "Something in the form is not right.",
+      "tooLarge": "That is too much for one request."
+    },
+    "guest": { "upload": "To upload your own CV you need an account." },
+    "shared": { "readOnly": "This example cannot be changed. Start a job of your own." },
+    "quota": {
+      "cvs": "There is no room for more CVs. Delete one first.",
+      "ads": "There is no room for more jobs. Delete one first."
+    },
+    "cv": { "notReady": "This CV is still being read. Try again in a moment." },
+    "edit": { "newFacts": "The line contains something that is not in the CV." },
+    "edits": { "full": "A CV can take 40 changes. Take one out first." },
+    "ad": {
+      "nothing": "No requirement was found in this text. Paste the whole advertisement.",
+      "length": "The advertisement must have between 30 and 20,000 characters."
+    },
+    "server": { "error": "Something went wrong here. Please try again." },
+    "name": { "length": "Please enter a name with up to 80 characters." },
+    "email": {
+      "invalid": "This is not an email address.",
+      "taken": "There is an account with this address already."
+    },
+    "password": { "length": "The password must have 8 to 128 characters." },
+    "text": {
+      "length": "Write between 2 and 400 characters.",
+      "characters": "The text contains characters that cannot be stored."
+    },
+    "sample": { "unknown": "This sample does not exist." },
+    "days": { "choice": "Choose 1, 7 or 30 days." },
+    "requirements": {
+      "count": "A job needs between 1 and 30 requirements.",
+      "invalid": "One of the requirements is not valid."
+    },
+    "line": { "unknown": "This line does not exist." },
+    "file": {
+      "bomb": "This file unpacks to far more than a CV needs, so it was not opened.",
+      "damaged": "This file is damaged. Save it again and upload the new one.",
+      "empty": "This file has no text.",
+      "fonts": "The letters in this file have no readable meaning. Save it again as PDF from Word.",
+      "heavy": "This file is too complicated to read. Save it again as PDF and try that one.",
+      "oldWord": "This is an old Word file (.doc). Save it as .docx or PDF.",
+      "pages": "Up to 12 pages, please.",
+      "password": "This file is protected with a password. Remove it and upload the file again.",
+      "scan": "This is a scanned picture without text. Upload the original file.",
+      "size": "The file is larger than 4 MB.",
+      "slow": "Reading this file took too long. Save it again as PDF and try that one.",
+      "text": "Not enough text for a CV was found.",
+      "type": "Only PDF and Word files (.docx) can be read."
+    }
+  }
+}
